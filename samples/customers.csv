@@ -1,0 +1,61 @@
+Name;CPF;Email;Phone;CEP;Birth Date;Credit Limit;City
+Júlia Souza;600.133.890-68;julia.souza1@example.org;(11) 91409-5506;09024-228;05/12/1966;9.089,75;Campinas
+  MARIA DA   CONCEIÇÃO  ;542.351.161-50;leticia.gomes2@mail.test;(11) 99928-7873;08223-459;19/05/1960;3.714,54;Santos
+Wagner Lima;959.310.341-45;wagner.lima3@example.com;(11) 91711-8527;18571-127;13/02/1995;5.849,80;São Paulo
+pedro henrique dos santos;192.832.764-85;natalia.lima4@example.org;(11) 98428-6977;06329-379;12/04/2002;5.718,87;Sorocaba
+Thiago Santos;953.767.242-55;thiago.santos5@example.com;(11) 96313-1916;08505-841;02/06/1985;5.067,27;Sorocaba
+Thiago Ferreira;012.269.166-00;thiago.ferreira6@example.org;+55 11 98888-7777;14087-370;08/03/1992;8.093,96;Guarulhos
+Sabrina Lima;270.482.814-80;sabrina.lima7@example.org;(11) 91188-2876;18595-768;09/11/1981;2.300,55;Osasco
+Wagner Santos;154.303.911-15;wagner.santos8@example.org;(11) 93504-7126;06293-552;1985-07-14;6.500,02;Guarulhos
+Carla Araújo;638.346.578-32;carla.araujo9@mail.test;(11) 99727-3060;05207-675;16/09/1970;5.540,77;São Paulo
+Henrique Santos;031.051.834-26;henrique.santos10@example.org;(11) 92049-6539;01689-602;18/04/1997;R$ 12.500,00;Guarulhos
+Gabriela Ferreira;656.670.106-07;gabriela.ferreira11@example.org;(11) 93167-8744;08962-803;16/07/1972;2.099,84;Santos
+Diego Santos;178.108.013-50;diego.santos12@example.com;(11) 94139-4116;04567890;05/07/1971;5.473,31;Guarulhos
+Rafael Almeida;468.723.430-52;rafael.almeida13@example.org;(11) 94502-7570;02921-168;13/01/1984;5.948,58;Sorocaba
+Thiago Silva;12191361900;thiago.silva14@example.com;(11) 96138-1936;02643-598;16/09/1993;3.058,65;Osasco
+Wagner Silva;624.751.079-95;wagner.silva15@example.org;(11) 92343-7868;19521-535;11/05/1973;6.244,33;São Paulo
+Carla Ferreira;784.980.841-05;CARLA.FERREIRA16@EXAMPLE.COM;(11) 94492-9288;09690-135;12/02/1975;6.291,20;Santos
+Diego da Rocha;487.401.640-55;diego.darocha17@example.com;(11) 92753-3546;09924-288;20/04/1981;4.703,81;Santos
+Eduarda Gomes;280.598.262-20;eduarda.gomes18@example.com;(11) 95291-3647;15478-564;23/07/1995;1.114,09;Santos
+Marcos da Rocha;692.322.602-39;marcos.darocha19@example.org;(11) 91653-6862;07883-698;08/11/1966;6.798,71;Santos
+Otávio Araújo;337.543.303-49;otavio.araujo20@mail.test;(11) 95065-5371;06216-806;23/02/1984;1.879,60;Santos
+;;;;;;;
+Isabela Ribeiro;142.940.196-62;isabela.ribeiro21@mail.test;(11) 92137-5573;12506-656;17/07/2003;9.339,03;Sorocaba
+Larissa Costa;088.356.159-09;larissa.costa22@mail.test;(11) 99379-2894;13622-921;19/04/1976;1.725,55;Sorocaba
+Diego Martins;366.299.468-20;diego.martins23@example.com;(11) 95920-9308;11134-682;14/06/1985;5.567,16;Santos
+João Santos;214.895.134-34;joao.santos24@example.com;(11) 98043-6279;16236-452;15/11/1973;9.484,94;Campinas
+Eduarda Silva;936.763.201-07;eduarda.silva25@mail.test;(11) 91757-5011;16569-625;28/02/1989;7.907,80;Campinas
+Felipe Araújo;889.579.868-63;felipe.araujo26@mail.test;(11) 99486-8611;02645-570;08/02/1989;3.820,59;Campinas
+André Ribeiro;347.143.455-08;andre.ribeiro27@example.org;(11) 98777-8373;09493-769;08/11/1977;9.496,80;São Paulo
+Eduarda Oliveira;760.366.909-08;eduarda.oliveira28@mail.test;(11) 94788-7275;06007-723;07/02/1986;7.338,69;Guarulhos
+Ana Pereira;467.065.627-93;ana.pereira29@example.com;(11) 95892-7389;14730-551;24/12/1994;4.499,28;Osasco
+Thiago Silva;653.755.646-53;thiago.silva30@mail.test;(11) 97455-1444;03750-658;14/03/1989;3.051,33;São Paulo
+Rafael Silva;330.923.271-95;rafael.silva31@example.org;(11) 99837-1853;12467-229;21/02/2001;1.772,03;Campinas
+Paula Martins;190.496.631-41;paula.martins32@example.org;(11) 95198-7043;06498-620;20/12/1967;3.987,39;Sorocaba
+Júlia Santos;518.506.716-05;julia.santos33@mail.test;(11) 92669-5941;04966-815;19/01/1982;9.438,84;Sorocaba
+Paula Martins;769.453.147-90;paula.martins34@example.com;(11) 93506-8135;06771-751;17/11/1977;9.793,61;Guarulhos
+Vanessa Rodrigues;454.948.083-19;vanessa.rodrigues35@example.com;(11) 97209-6511;01940-506;28/06/1971;8.217,45;Campinas
+André Costa;363.495.788-30;andre.costa36@mail.test;(11) 99004-4937;16600-661;23/08/1988;1.095,37;Guarulhos
+André Ferreira;518.233.749-30;andre.ferreira37@example.org;(11) 96419-6764;15868-277;10/05/1974;2.738,24;Osasco
+João Souza;008.427.109-49;joao.souza38@mail.test;(11) 94180-5853;08454-369;06/05/1960;9.129,35;Guarulhos
+Rafael Almeida;190.229.413-02;rafael.almeida39@example.com;(11) 96582-4020;02683-258;28/08/1967;2.410,62;Osasco
+   ;;;;;;;
+Otávio Rodrigues;909.133.412-66;otavio.rodrigues40@example.com;(11) 94697-9561;13464-461;15/05/1997;7.312,72;Campinas
+Thiago Souza;447.134.936-86;thiago.souza41@example.com;(11) 93564-1043;14386-461;23/10/1990;5.033,29;Osasco
+Henrique Gomes;746.488.771-95;henrique.gomes42@example.org;(11) 93441-5352;05660-073;02/03/1979;5.449,15;São Paulo
+Otávio Martins;490.278.742-39;otavio.martins43@example.org;(11) 96280-5102;01847-093;08/11/1996;1.783,86;Guarulhos
+Júlia Ribeiro;567.468.071-00;julia.ribeiro44@mail.test;(11) 99056-2494;16401-356;14/06/1980;2.878,20;Santos
+Larissa Souza;859.770.348-22;larissa.souza45@example.com;(11) 97622-9431;01037-673;28/09/1989;7.055,24;Santos
+Paula da Rocha;086.131.712-22;paula.darocha46@mail.test;(11) 98941-2989;01945-996;21/10/1975;3.318,70;Sorocaba
+Lucas Mendes;484.677.378-76;lucas.mendes@example.com;(11) 91234-5678;01310-100;10/03/1990;2.000,00;São Paulo
+Fernanda Alves;111.111.111-11;fernanda@example.com;(11) 92345-6789;01311-000;22/08/1988;1.500,00;Santos
+Ricardo Nunes;263.982.146-68;ricardo.nunes@;(11) 93456-7890;02020-020;05/05/1979;3.000,00;Campinas
+Beatriz Moura;584.044.997-05;;(11) 94567-8901;03030-030;12/12/1995;800,00;Osasco
+Gustavo Reis;278.755.886-00;gustavo.reis@example.com;(11) 95678-9012;1234-56;01/01/1992;1.200,00;Guarulhos
+Camila Duarte;753.396.360-11;camila.duarte@example.com;(11) 96789-0123;04040-040;15/06/2099;2.200,00;Sorocaba
+Rodrigo Prado;576.627.028-39;rodrigo.prado@example.com;(11) 97890-1234;05050-050;31/02/1990;900,00;São Paulo
+Patrícia Lopes;951.718.702-50;patricia.lopes@example.com;1234;06060-060;20/04/1987;abc;Santos
+;621.745.961-21;sem.nome@example.com;(11) 98901-2345;07070-070;09/09/1999;1.000,00;Campinas
+Mariana Teixeira;54235116150;mariana.teixeira@example.com;(11) 99012-3456;08080-080;03/03/1993;1.100,00;Osasco
+Leonardo Castro;586.578.091-33;JULIA.SOUZA1@EXAMPLE.ORG;(11) 90123-4567;09090-090;11/11/1991;1.300,00;Guarulhos
+Simone Barros;343.161.172-98;simone at example.com;(11) 91111-2222;10101-010;07/07/1977;600,00;Sorocaba
