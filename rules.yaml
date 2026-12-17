@@ -1,0 +1,35 @@
+# Rules used by csv-cleaner. Run with: csv-cleaner FILE --rules rules.yaml
+# Column names are matched after normalizing headers ("Birth Date" -> "birth_date").
+
+# Rows with an empty value in any of these columns are rejected.
+required_columns:
+  - name
+  - cpf
+  - email
+
+# How each column is tidied up BEFORE validation.
+# Available: name, lower, digits, phone, cep, date, number
+cleaners:
+  name: name            # "MARIA DA silva" -> "Maria da Silva"
+  email: lower          # "Ana@Mail.COM"   -> "ana@mail.com"
+  cpf: digits           # "123.456.789-09" -> "12345678909"
+  phone: phone          # "+55 (11) 98765-4321" -> "11987654321"
+  cep: cep              # "01310100"       -> "01310-100"
+  birth_date: date      # "25/12/1990"     -> "1990-12-25"
+  credit_limit: number  # "R$ 1.234,56"    -> 1234.56
+
+# Which check applies to each column. Empty cells are skipped here
+# (the "required_columns" rule takes care of them).
+# Available: cpf, email, phone, cep, past_date, number
+validators:
+  cpf: cpf
+  email: email
+  phone: phone
+  cep: cep
+  birth_date: past_date
+  credit_limit: number
+
+# A row is a duplicate if one of these values already appeared in an earlier row.
+duplicate_keys:
+  - cpf
+  - email
